@@ -1,5 +1,3 @@
-# The "Relay Early" attack and hidden service chat
-
 Today, details were released about the attack against Tor users that was to be presented at Black Hat 2014. The [security announcement](https://blog.torproject.org/blog/tor-security-advisory-relay-early-traffic-confirmation-attack) explains that a set of relays were attacking hidden service directory requests between January 30 and July 4, ostensibly for research purposes.
 
 For Tor users, the impact of this attack is:
