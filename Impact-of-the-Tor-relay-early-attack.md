@@ -41,4 +41,4 @@ Ricochet will be publishing roadmaps and design proposals soon, outlining ways t
 
 Tor needs help maintaining and researching problems related to hidden services. In particular, the "next generation" hidden service proposal would have reduced the effectiveness of this specific attack.
 
-TorChat should not be used; it is dangerous, unmaintained software.
+TorChat should not be used; it is unmaintained and potentially unsafe.
