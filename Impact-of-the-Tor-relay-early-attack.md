@@ -13,7 +13,7 @@ This attack cannot compromise the connection content. No web requests or messagi
 
 ## Impact for Ricochet (or TorChat)
 
-These tools frequently tries to connect to hidden services. This makes it especially likely that any user who had a malicious guard, and ran their client frequently, would be affected.
+These tools frequently try to connect to hidden services. This makes it especially likely that any user who had a malicious guard, and ran their client frequently, would be affected.
 
 If a user was affected by all of the conditions above, this attacker could associate the user's IP address with the attempted connection to a contact's address. If publication of the service was impacted, the attacker could associate the user's IP address with their own contact address.
 
