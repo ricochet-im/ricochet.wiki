@@ -25,10 +25,12 @@ Used for: text on top of Primary Blue
 
 
 **Light Grey:** #f5f5f5 (RGB 245, 245, 245)
+
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
 
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
+
 Used for: in place of black
 
 
