@@ -15,21 +15,25 @@ Mockup sort-of adhering to current guide:
 ## Colors
 
 **Primary Blue:** #1b89e3 (RGB 27,137,227)
+![Primary Blue](https://i.imgur.com/oybuvtk.png)
 
 Used for: background of speech bubbles, links, interface labels and iconography. 
 
 
 **Almost White:** #fdfdfd (RGB 253, 253, 253)
+![Almost White](https://i.imgur.com/E3vkZTx.png)
 
 Used for: text on top of Primary Blue
 
 
 **Light Grey:** #f3f3f3 (RGB 243, 243, 243)
+![Light Grey](https://i.imgur.com/ZmWXCp8.png)
 
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
 
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
+![Almost Black](https://i.imgur.com/46HxU68.png)
 
 Used for: in place of black
 
