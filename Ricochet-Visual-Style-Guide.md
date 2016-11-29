@@ -18,7 +18,9 @@ Mockup sort-of adhering to current guide:
 
 Used for: background of speech bubbles, links, interface labels and iconography. 
 
+
 **Almost White:** #fdfdfd (RGB 253, 253, 253)
+
 Used for: text on top of Primary Blue
 
 
