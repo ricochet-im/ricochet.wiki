@@ -2,7 +2,7 @@ The intent of this document is to discuss and document things like colors, fonts
 
 Mockup sort-of adhering to current guide: 
 
-![Ricochet Mockup](https://cloud.githubusercontent.com/assets/5319916/20717629/fc806894-b60a-11e6-9940-66e6ed799158.png)
+![Ricochet Mockup](https://cloud.githubusercontent.com/assets/5319916/20720174/08a5ecfe-b613-11e6-9fa6-131b5ffcc1db.png)
 
 ## Fonts
 
