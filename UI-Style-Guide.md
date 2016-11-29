@@ -1,6 +1,10 @@
 # UI Style Guide
 
-The intent of this document is to discuss things like colors, fonts, drop-shadows, and so on.
+The intent of this document is to discuss things like colors, fonts, drop-shadows, and so on. This is a living, and very new wiki page so it will probably change rapidly.
+
+Mockup sort-of adhering to current guide: 
+
+![Ricochet Mockup](https://cloud.githubusercontent.com/assets/5319916/20717629/fc806894-b60a-11e6-9940-66e6ed799158.png)
 
 ## Fonts
 
@@ -16,14 +20,17 @@ The intent of this document is to discuss things like colors, fonts, drop-shadow
 
 Used for: background of speech bubbles, links, interface labels and iconography. 
 
+**Almost White:** #fdfdfd (RGB 253, 253, 253)
+Used for: text on top of Primary Blue
+
 
 **Light Grey:** #f5f5f5 (RGB 245, 245, 245)
-
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
 
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
-
 Used for: in place of black
+
+
 
 [[ a lot more coming soon ]]
