@@ -1,4 +1,4 @@
-The intent of this document is to discuss and document things like colors, fonts, drop-shadows, and so on for Ricochet's UI. This is a living, and very new wiki page so it will probably change rapidly.
+The intent of this document is to discuss and document things like colors, fonts, drop-shadows, and so on for Ricochet's UI. This is a live wiki page, and it is very new, so it will probably change rapidly.
 
 Mockup sort-of adhering to current guide: 
 
@@ -24,7 +24,7 @@ Used for: background of speech bubbles, links, interface labels and iconography.
 Used for: text on top of Primary Blue
 
 
-**Light Grey:** #f5f5f5 (RGB 245, 245, 245)
+**Light Grey:** #f2f4f7 (RGB 242, 244, 247)
 
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
