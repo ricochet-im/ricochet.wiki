@@ -13,12 +13,17 @@ The intent of this document is to discuss things like colors, fonts, drop-shadow
 ## Colors
 
 **Primary Blue:** #1b89e3 (RGB 27,137,227)
+
 Used for: background of speech bubbles, links, interface labels and iconography. 
 
+
 **Light Grey:** #f5f5f5 (RGB 245, 245, 245)
+
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
+
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
+
 Used for: in place of black
 
 [[ a lot more coming soon ]]
