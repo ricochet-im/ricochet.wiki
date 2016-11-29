@@ -24,7 +24,7 @@ Used for: background of speech bubbles, links, interface labels and iconography.
 Used for: text on top of Primary Blue
 
 
-**Light Grey:** #f2f4f7 (RGB 242, 244, 247)
+**Light Grey:** #f3f3f3 (RGB 243, 243, 243)
 
 Used for: background of speech bubbles, background of interfaces that are not transparent.
 
