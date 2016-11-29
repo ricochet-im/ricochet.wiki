@@ -1,4 +1,4 @@
-The intent of this document is to discuss things like colors, fonts, drop-shadows, and so on for Ricochet's UI. This is a living, and very new wiki page so it will probably change rapidly.
+The intent of this document is to discuss and document things like colors, fonts, drop-shadows, and so on for Ricochet's UI. This is a living, and very new wiki page so it will probably change rapidly.
 
 Mockup sort-of adhering to current guide: 
 
