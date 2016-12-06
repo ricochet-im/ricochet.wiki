@@ -1,8 +1,12 @@
 The intent of this document is to discuss and document things like colors, fonts, drop-shadows, and so on for Ricochet's UI. This is a live wiki page, and it is very new, so it will probably change rapidly.
 
-Mockup sort-of adhering to current guide: 
+**Mockup adhering to current guide:**
 
 ![Ricochet Mockup](http://i.imgur.com/J5MYSQu.png)
+
+**Mockup with annotated metrics:**
+
+[[[coming soon]]]
 
 ## Fonts
 
