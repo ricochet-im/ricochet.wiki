@@ -2,7 +2,7 @@ The intent of this document is to discuss and document things like colors, fonts
 
 Mockup sort-of adhering to current guide: 
 
-![Ricochet Mockup](https://i.imgur.com/WrCD5G3.png)
+![Ricochet Mockup](http://i.imgur.com/J5MYSQu.png)
 
 ## Fonts
 
@@ -39,8 +39,15 @@ Used for: everywhere we'd normally use white.
 
 ![Light Grey](https://i.imgur.com/ZmWXCp8.png)
 
-
 Used for: contacts (left) side of window, background of interfaces that are not transparent.
+
+
+**SemiLight Grey** #dedede (RGB 222, 222, 222)
+
+![Semilight Grey](http://i.imgur.com/GRh0Zo0.png)
+
+Used for: diving lines on top of Light Grey interfaces
+
 
 **Medium Grey*** #979797 (RGB 183, 183, 187)
 
