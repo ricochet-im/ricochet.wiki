@@ -44,7 +44,7 @@ Used for: contacts (left) side of window, background of interfaces that are not 
 
 **Medium Grey*** #979797 (RGB 183, 183, 187)
 
-[Medium Grey](http://i.imgur.com/VTEFfeq.png)
+![Medium Grey](http://i.imgur.com/VTEFfeq.png)
 
 User for: Offline list, divider lines, the stroke around the other person's conversation
 
