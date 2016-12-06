@@ -2,14 +2,14 @@ The intent of this document is to discuss and document things like colors, fonts
 
 Mockup sort-of adhering to current guide: 
 
-![Ricochet Mockup](https://cloud.githubusercontent.com/assets/5319916/20720174/08a5ecfe-b613-11e6-9fa6-131b5ffcc1db.png)
+![Ricochet Mockup](https://cloud.githubusercontent.com/assets/5319916/20913678/b1e8d216-bb2e-11e6-957c-b786cf802869.png)
 
 ## Fonts
 
-[Rubik](https://www.fontsquirrel.com/fonts/rubik) and [Liberation Sans](https://www.fontsquirrel.com/fonts/liberation-sans). Both are free, open source projects released under the [SIL Open Font License](http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web).
+[Open Sans](https://www.fontsquirrel.com/fonts/open-sans) and [Liberation Sans](https://www.fontsquirrel.com/fonts/liberation-sans). Both are free, open source projects released under the [SIL Open Font License](http://scripts.sil.org/cms/scripts/page.php?item_id=OFL_web).
 
-* **Interface headings:** Rubik Medium
-* **Interface text:** Rubik Regular
+* **Interface headings:** Open Sans Semibold
+* **Interface text:** Open Sans Regular
 * **Speech bubbles:** Liberation Sans Regular
 
 ## Colors
@@ -18,28 +18,42 @@ Mockup sort-of adhering to current guide:
 
 ![Primary Blue](https://i.imgur.com/oybuvtk.png)
 
-Used for: background of speech bubbles, links, interface labels and iconography. 
+Used for: stroke around speech bubbles, links, interface labels and iconography. 
+
+
+**Secondary Blue:** #4193D6 (RGB 65, 147, 214)
+
+![Secondary Blue](https://i.imgur.com/Y1MNVgh.png)
+
+Used for: bubbles around contacts, numbers in circles
 
 
 **Almost White:** #fdfdfd (RGB 253, 253, 253)
 
 ![Almost White](https://i.imgur.com/E3vkZTx.png)
 
-Used for: text on top of Primary Blue
+Used for: everywhere we'd normally use white.
 
 
 **Light Grey:** #f3f3f3 (RGB 243, 243, 243)
 
 ![Light Grey](https://i.imgur.com/ZmWXCp8.png)
 
-Used for: background of speech bubbles, background of interfaces that are not transparent.
+
+Used for: contacts (left) side of window, background of interfaces that are not transparent.
+
+**Medium Grey*** #979797 (RGB 183, 183, 187)
+
+[Medium Grey](http://i.imgur.com/VTEFfeq.png)
+
+User for: Offline list, divider lines, the stroke around the other person's conversation
 
 
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
 
 ![Almost Black](https://i.imgur.com/46HxU68.png)
 
-Used for: in place of black
+Used for: in place of black, Contacts
 
 
 
