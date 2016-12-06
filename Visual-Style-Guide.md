@@ -2,7 +2,7 @@ The intent of this document is to discuss and document things like colors, fonts
 
 **Mockup adhering to current guide:**
 
-![Ricochet Mockup](http://i.imgur.com/J5MYSQu.png)
+![Ricochet Mockup](http://i.imgur.com/ERmOOoc.png)
 
 **Mockup with annotated metrics:**
 
@@ -57,7 +57,7 @@ Used for: diving lines on top of Light Grey interfaces
 
 ![Medium Grey](http://i.imgur.com/VTEFfeq.png)
 
-User for: Offline list, divider lines, the stroke around the other person's conversation
+User for: Offline list, divider lines, the stroke around the other person's conversation, the stroke around the input
 
 
 **Almost Black (Blue):** #101822 (RGB 16, 24, 34)
