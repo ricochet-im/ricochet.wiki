@@ -6,7 +6,7 @@ The intent of this document is to discuss and document things like colors, fonts
 
 **Mockup with annotated metrics:**
 
-[[[coming soon]]]
+[[coming soon]]
 
 ## Fonts
 
