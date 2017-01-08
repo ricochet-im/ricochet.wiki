@@ -2,7 +2,7 @@ The intent of this document is to discuss and document things like colors, fonts
 
 **Mockup adhering to current guide:**
 
-![Ricochet Mockup](http://i.imgur.com/ERmOOoc.png)
+![Ricochet Mockup](http://i.imgur.com/I0HzIHP.png)
 
 **Mockup with annotated metrics:**
 
