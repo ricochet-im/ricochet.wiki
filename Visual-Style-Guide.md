@@ -4,9 +4,12 @@ The intent of this document is to discuss and document things like colors, fonts
 
 ![Ricochet Mockup](http://i.imgur.com/I0HzIHP.png)
 
-**Mockup with annotated metrics:**
+**Mockup with metrics:**
 
-[[coming soon]]
+The current style guide is currently being rebuilt (AS OF MAY 21 2017) in CSS -- which are effectively metrics.  so that we don't have to worry about proprietary tooling, and we can also have basic interaction design documented this way as well. 
+
+[Ricochet UI Style Guide in HTML/CSS Live Demo](https://jpt.github.io/ricochet-ui/)
+[Assets and code](https://github.com/jpt/ricochet-ui)
 
 ## Fonts
 
