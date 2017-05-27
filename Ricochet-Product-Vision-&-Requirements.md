@@ -1,1 +1,3 @@
 Encryption is not an answer alone. Prior to the Snowden revelations, former NSA official Bill Binney spoke with Wired magazine about domestic spying based mostly on metadata: _Binney held his thumb and forefinger close together. “We are, like, that far from a turnkey totalitarian state."_ Former CIA director Michael Hayden has stated that "we kill people based on metadata." Ricochet is a harm-reduction tool for journalists, activists, academics, and others at high risk of communications interception. Seamlessly routed over the Tor network, Ricochet provides anonymity out of the box on top of end-to-end encryption and a built-in threat model. 
+
+[ much more coming soon 5/27]
