@@ -1,0 +1,3 @@
+Hi.  Not sure if this is the right way to ask questions, but it seems more appropriate than an Issue.
+
+So, how do you use Ricochet (actually, any P2P app that works by creating an onion service to connect to) from behind a NAT and/or firewall?  This seems very similar (maybe even the same) as the corresponding problem with VOIP; in that world, there are devilishly complex "solutions" like STUN which I personally have never been able to make work for me, and which may not be transferrable to the high privacy world of Ricochet anyway.  So is the only way to punch a hole in the firewall for the tor relay port and forward it to the communicating device ?
